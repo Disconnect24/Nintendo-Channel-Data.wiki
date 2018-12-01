@@ -1,0 +1,1 @@
+Welcome to the wiki regarding Nintendo Channel data!
