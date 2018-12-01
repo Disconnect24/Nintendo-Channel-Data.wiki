@@ -1,4 +1,4 @@
-Unlike other applications, the Nintendo Channel tells the KD IOS module that it handles its own keys. While entirely true, it does ultimately mean the key needs to be modified.
+Unlike other applications, the Nintendo Channel tells the KD IOS module that it handles its own keys. While entirely true, it does ultimately mean the channel's key needs to be modified.
 
 ## Creating the key 
 
